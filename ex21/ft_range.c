@@ -32,7 +32,11 @@ int	*ft_range(int min, int max)
 }
 
 /*#include <stdio.h>
+<<<<<<< HEAD
 int	main(void)
+=======
+int	main()
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093
 {
 	int	min = 1;
 	int	max = 10;

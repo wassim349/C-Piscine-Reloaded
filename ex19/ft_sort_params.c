@@ -6,12 +6,25 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 07:22:54 by wgourmat          #+#    #+#             */
+<<<<<<< HEAD
 /*   Updated: 2026/11/05 17:28:27 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 void	ft_putchar(char c);
 
+=======
+/*   Updated: 2026/11/03 07:29:29 by wgourmat         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include <unistd.h>
+
+char ft_putchar(char c)
+{
+    write(1, &c, 1);
+}
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093
 int	ft_strcmp(char *s1, char *s2)
 {
 	int	i;
@@ -48,8 +61,13 @@ void	ft_swap(char **a, char **b)
 
 int	main(int argc, char *argv[])
 {
+<<<<<<< HEAD
 	int	i;
 	int	j;
+=======
+	int		i;
+	int		j;
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093
 
 	i = 1;
 	while (i < argc - 1)
@@ -73,3 +91,7 @@ int	main(int argc, char *argv[])
 	}
 	return (0);
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093

@@ -17,6 +17,10 @@ typedef struct s_point
 {
 	int	x;
 	int	y;
+<<<<<<< HEAD
 }		t_point;
+=======
+}	t_point;
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093
 
 #endif

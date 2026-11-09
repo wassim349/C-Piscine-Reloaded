@@ -10,8 +10,15 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+<<<<<<< HEAD
 void	ft_div_mod(int a, int b, int *div, int *mod)
 {
 	*div = a / b;
 	*mod = a % b;
+=======
+void    ft_div_mod(int a, int b, int *div, int *mod)
+{
+    *div = a / b;
+    *mod = a % b;
+>>>>>>> 517d9f23a567cd8bee6dd293d1ea7066bd433093
 }
